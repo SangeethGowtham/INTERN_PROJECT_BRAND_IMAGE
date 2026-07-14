@@ -1,0 +1,12 @@
+flask
+flask-cors
+opencv-python
+Pillow
+numpy
+requests
+scikit-learn
+imagehash
+duckduckgo-search
+# OCR — install ONE of these for text verification (both are optional, system works without them)
+easyocr         # pure Python, ~1.5GB model download, recommended
+# pytesseract     # pip install pytesseract  (also needs Tesseract binary: https://github.com/tesseract-ocr/tesseract)
